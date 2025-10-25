@@ -1,0 +1,7 @@
+{
+  "name": "MITODO: Your City, Connected",
+  "description": "An AI-driven multi-service super app for urban mobility and assistance, featuring cab booking, parcel delivery, fuel delivery, and on-demand mechanic assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
